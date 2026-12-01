@@ -19,10 +19,10 @@ public class StorageCommand {
 //            storageSubsystem.setStoragePower(-0.5);
 //        }
         if(gamepad.left_trigger_pressed){
-            storageSubsystem.setStoragePower(1);
+            storageSubsystem.setPower(1);
         }
         else {
-            storageSubsystem.setStoragePower(0);
+            storageSubsystem.setPower(0);
         }
     }
     public void shutdown(){

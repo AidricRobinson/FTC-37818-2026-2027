@@ -24,9 +24,9 @@ public class AutoShootCommand {
         }
         while (2000 + startTime < elapsedTime.milliseconds() && elapsedTime.milliseconds() < 5000 + startTime){
             double storageOutput = 0.5;  //to be changed
-            storageSubsystem.setStoragePower(storageOutput);
+            storageSubsystem.setPower(storageOutput);
         }
-        storageSubsystem.setStoragePower(0);
+        storageSubsystem.setPower(0);
         pollenFlywheelSubsystem.setFlywheelPower(0);
     }
 }

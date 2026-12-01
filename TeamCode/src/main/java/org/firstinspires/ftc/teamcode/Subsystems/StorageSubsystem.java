@@ -8,7 +8,7 @@ public class StorageSubsystem {
     public  StorageSubsystem(OpMode opMode){
         storageServo = opMode.hardwareMap.get(CRServo.class, "storage");
     }
-    public void setStoragePower(double power){
+    public void setPower(double power){
         storageServo.setPower(power);
     }
     public void shutdown(){
