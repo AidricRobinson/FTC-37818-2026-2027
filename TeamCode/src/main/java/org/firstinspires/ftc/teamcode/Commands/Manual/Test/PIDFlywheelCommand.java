@@ -43,12 +43,12 @@ public class PIDFlywheelCommand {
         else {
             pollenFlywheelSubsystem2.setFlywheelPower(0);
         }
-        telemetry.addData("FLywheel RPM", pollenFlywheelSubsystem2.getRPM());
-        telemetry.addData("error", error);
-        telemetry.addData("Total KP Calc", (kp * error));
-        telemetry.addData("Output", output);
-
-        telemetry.update();
+//        telemetry.addData("FLywheel RPM", pollenFlywheelSubsystem2.getRPM());
+//        telemetry.addData("error", error);
+//        telemetry.addData("Total KP Calc", (kp * error));
+//        telemetry.addData("Output", output);
+//
+//        telemetry.update();
     }
     public void Shutdown(){
         pollenFlywheelSubsystem2.shutdown();

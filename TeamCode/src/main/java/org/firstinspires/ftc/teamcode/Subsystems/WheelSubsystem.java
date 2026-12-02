@@ -100,8 +100,8 @@ public class WheelSubsystem {
             BLMotor.setPower((rotY - rotX + rx));
             BRMotor.setPower((rotY + rotX - rx));
 
-        telemetry.addData("yaw", getYaw());
-        telemetry.update();
+//        telemetry.addData("yaw", getYaw());
+//        telemetry.update();
     }
     public void robotOrientedOperate(Gamepad gamepad, Telemetry telemetry) {
 

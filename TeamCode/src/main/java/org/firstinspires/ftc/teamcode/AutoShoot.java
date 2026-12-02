@@ -31,7 +31,7 @@ public class AutoShoot extends LinearOpMode {
     WheelSubsystem wheelSubsystem;
     @Override
     public void runOpMode(){
-        //INITALIZE STUFF HERE ////////////////
+        //INITIALIZE STUFF HERE ////////////////
         pollenFlywheelSubsystem = new PollenFlywheelSubsystem(this);
         storageSubsystem = new StorageSubsystem(this);
         elapsedTime = new ElapsedTime();
@@ -39,7 +39,7 @@ public class AutoShoot extends LinearOpMode {
         wheelSubsystem = new WheelSubsystem(this);
         autoDriveCommand = new AutoDriveCommand(wheelSubsystem);
         autoIntakeCommand = new AutoIntakeCommand(intakeSubsystem);
-        autoShootCommand = new AutoShootCommand(pollenFlywheelSubsystem, storageSubsystem, elapsedTime);
+        autoShootCommand = new AutoShootCommand(pollenFlywheelSubsystem, storageSubsystem, elapsedTime,intakeSubsystem);
 
 
         /////////////////////////////////////
@@ -47,7 +47,11 @@ public class AutoShoot extends LinearOpMode {
 
         waitForStart();
         //PUT THE BULK CONTENT HERE
-        autoShootCommand.operate();
+        autoShootCommand.operate(0.5,5);
+        autoDriveCommand.AutoStrafe(24, telemetry);
+        autoDriveCommand.AutoDrive(-48, telemetry);
+        autoDriveCommand.AutoStrafe(3000000, telemetry);
+
 
 
 
