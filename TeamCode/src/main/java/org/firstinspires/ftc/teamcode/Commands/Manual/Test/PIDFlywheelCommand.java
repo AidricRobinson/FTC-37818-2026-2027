@@ -44,10 +44,10 @@ public class PIDFlywheelCommand {
         else {
             flywheelSubsystem2.setFlywheelPower(0);
         }
-        telemetry.addData("FLywheel RPM", flywheelSubsystem2.getRPM());
-        telemetry.addData("error", error);
-        telemetry.addData("Total KP Calc", (kp * error));
-        telemetry.addData("Output", output);
+//        telemetry.addData("FLywheel RPM", flywheelSubsystem2.getRPM());
+//        telemetry.addData("error", error);
+//        telemetry.addData("Total KP Calc", (kp * error));
+//        telemetry.addData("Output", output);
 
         telemetry.update();
     }
