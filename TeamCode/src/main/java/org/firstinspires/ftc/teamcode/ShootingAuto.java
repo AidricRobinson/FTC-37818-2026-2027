@@ -35,15 +35,15 @@ public class ShootingAuto extends LinearOpMode {
 //        if (opModeIsActive() && !isStopRequested()) {
 //            while (opModeIsActive() && !isStopRequested()) {
 
-                autoShootCommand.operate();
+                autoShootCommand.operate(2, 6);
                 autoDriveCommand.AutoStrafe(-18);
                 autoDriveCommand.AutoDrive(48);
                 autoDriveCommand.yawStrafe(-90);
                 autoDriveCommand.AutoStrafe(-24);
 //
 //                break;  // Break out of while loop and end the code
-//            }
-//        }
+//
+//
     }
 
 }
